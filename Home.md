@@ -1,5 +1,5 @@
 Welcome to the node-git-api wiki!
 
 ## Installation
-```node
+```posh
 npm install node-git-api
